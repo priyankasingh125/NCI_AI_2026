@@ -1,0 +1,12 @@
+.venv/
+
+.env
+data/
+*.zip
+temp_load.csv
+__pycache__/
+.pytest_cache/
+test_soda3.py
+tnp_daily_partial.csv
+
+*.part
